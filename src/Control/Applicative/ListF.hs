@@ -158,7 +158,7 @@ mapListF = coerce
 --   :+: ...                        -- etc.
 -- @
 --
--- This is the Free 'Plus' on any 'Functor' @f@.
+-- This is the Free 'Alt' on any 'Functor' @f@.
 --
 -- Incidentally, if used with a 'Contravariant' @f@, this is instead the
 -- free 'Divise'.
