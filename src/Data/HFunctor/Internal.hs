@@ -70,7 +70,7 @@ import GHC.Generics
 -- It "enhances" a functor with extra structure (sort of like how a monad
 -- transformer enhances a 'Monad' with extra structure).
 --
--- As a uniform inteface, we can "swap the underlying functor" (also
+-- As a uniform interface, we can "swap the underlying functor" (also
 -- sometimes called "hoisting").  This is what 'hmap' does: it lets us swap
 -- out the @f@ in a @t f@ for a @t g@.
 --
